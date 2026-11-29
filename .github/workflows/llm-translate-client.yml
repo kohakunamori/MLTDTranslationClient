@@ -43,14 +43,14 @@ jobs:
     timeout-minutes: 90
     steps:
       - name: Checkout Client sources
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           fetch-depth: 0
           filter: blob:none
           ref: main
 
       - name: Set up Python
-        uses: actions/setup-python@v7
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: '3.11'
 
@@ -103,7 +103,7 @@ jobs:
 
       - name: Checkout translation engine only for a nonempty queue
         if: steps.collect.outputs.items != '0'
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           repository: kohakunamori/MLTDTranslationAssets
           ref: main
@@ -118,7 +118,7 @@ jobs:
 
       - name: Set up uv
         if: steps.collect.outputs.items != '0'
-        uses: astral-sh/setup-uv@v10.3.3
+        uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
         with:
           enable-cache: true
 
@@ -373,7 +373,7 @@ jobs:
 
       - name: Upload translation diagnostics
         if: ${{ failure() || vars.MLTD_KEEP_SUCCESS_DIAGNOSTICS == 'true' }}
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         continue-on-error: true
         with:
           name: client-translation-report-${{ github.run_id }}
