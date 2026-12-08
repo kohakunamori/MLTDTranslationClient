@@ -9,7 +9,7 @@
     "translation_sources": "repo_text_and_images; generated_unity3d_is_a_CI_output_and_APK_release_asset"
   },
   "provenance": {
-    "client_version": "9.0.400",
+    "client_version": "9.0.500",
     "axis": "client"
   },
   "counts": {
@@ -24,14 +24,14 @@
       "manifest": "manifests/bottom-bar.manifest.json",
       "slot_count": 7,
       "translation_source": {
-        "relative_path": "localization/9.0.400/apk-ui-strings-zhcn.json",
-        "sha256": "3900dabbe924189c323b3f90374054e5938cf3d076b782dd2658e8d504cfc1b7",
+        "relative_path": "localization/9.0.500/apk-ui-strings-zhcn.json",
+        "sha256": "ccbcd10968abf301e393c1fc973b1b9368a0e976e1e2282aa4b410b6e1219f44",
         "bytes": 3462,
         "kind": "json-source"
       },
       "visual_sources": [
         {
-          "relative_path": "localization/9.0.400/visuals/bottom-bar-off-v5.png",
+          "relative_path": "localization/9.0.500/visuals/bottom-bar-off-v5.png",
           "sha256": "d3c1bbffc483437a72135f040406c074479fdd836a58c101e2646f1fc4306289",
           "bytes": 87107,
           "kind": "image-source",
@@ -42,7 +42,7 @@
           ]
         },
         {
-          "relative_path": "localization/9.0.400/visuals/bottom-bar-on-v3.png",
+          "relative_path": "localization/9.0.500/visuals/bottom-bar-on-v3.png",
           "sha256": "87fc1686f6ca4d9317169c88e854cf5991f564ccb24abe4dd2cec247240585e6",
           "bytes": 113516,
           "kind": "image-source",
@@ -57,20 +57,20 @@
     {
       "name": "runtime-bi",
       "kind": "encrypted-gtx-textasset",
-      "target": "resources.assets:651",
+      "target": "resources.assets:653",
       "textasset": "BI_jp.gtx",
       "records": 632,
       "unique_keys": 628,
       "source": {
         "relative_path": "data.unity3d",
-        "sha256": "fcc6ac5772f78902d4eac81fe445ffa4ab3cea686fd40ea78f8d4ecabe10903b",
-        "bytes": 71506245
+        "sha256": "c2e4aee88c71495f97f9f74e620fbcb986154174cf13f7822a90e3f201803fcc",
+        "bytes": 71729749
       },
       "translation_source": {
-        "relative_path": "localization/9.0.400/runtime-bi-zhcn.json",
+        "relative_path": "localization/9.0.500/runtime-bi-zhcn.json",
         "kind": "json-source",
-        "sha256": "d2da9ea3364b4789cfdb96e8f5a730a4ce8b8fa25d37664eab53589aa952d39d",
-        "bytes": 259504
+        "sha256": "9e7d3098864794c92b92af881baaafc325a2262196fa9ca257d32876e3d68edb",
+        "bytes": 259431
       }
     },
     {
@@ -87,9 +87,9 @@
       "target": "UI.Text.m_Text;DLText.m_Text;PictgraphText.mText",
       "records": 1730,
       "translation_source": {
-        "relative_path": "localization/9.0.400/component-text-zhcn.json",
+        "relative_path": "localization/9.0.500/component-text-zhcn.json",
         "kind": "json-source",
-        "sha256": "5ec76ed5dc329401f05e19adb22aaf81a3cef1daed17e603b4c7b896e24472b2",
+        "sha256": "036c54a6c4fd6e04a7c6f624f09fb3596c1e70a998599089bcfdd0de1bdf1a29",
         "bytes": 670056
       },
       "android_records": 23
