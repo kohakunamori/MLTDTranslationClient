@@ -20197,11 +20197,35 @@
       "zh": "服装一键切换",
       "status": "accepted",
       "source_sha256": "b7114bda1d729990b3f32eab524e903dfab7f9db52cbcefd7d6dc3a7f45b84fc"
+    },
+    {
+      "ja": "両扉",
+      "zh": "双开门",
+      "status": "accepted",
+      "source_sha256": "a9bba57183b9d972d838026bb4b762ca0d7710845357ad9e40f69d42cc4c8d9b"
+    },
+    {
+      "ja": "獲得した\nスタンドポップを設定しますか？",
+      "zh": "要设置获得的立牌吗？",
+      "status": "accepted",
+      "source_sha256": "ae1697222d7e2925b029801f25cc7810bdb05c3845d015f314add3439ea4bd98"
+    },
+    {
+      "ja": "獲得した\nドアデコアイテムの設定を行いますか？",
+      "zh": "已获得\n要设置门饰物品吗？",
+      "status": "accepted",
+      "source_sha256": "d129943f2daac4ebec325f31caea18486e275d75b9670c3e9e4ad27dd8884f96"
+    },
+    {
+      "ja": "ステージ準備へ",
+      "zh": "前往舞台准备",
+      "status": "accepted",
+      "source_sha256": "e3406ee2784cd40de9a9ae35c3e5c9059ef1994158c39bd651827cdf451674a6"
     }
   ],
   "counts": {
-    "sources": 1841,
-    "accepted": 1763,
+    "sources": 1845,
+    "accepted": 1767,
     "excluded": 78
   },
   "runtime_visibility_verified": false,

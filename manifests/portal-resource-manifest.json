@@ -1,7 +1,7 @@
 {
   "categories": [
     {
-      "accepted": 2378,
+      "accepted": 2382,
       "bundles": {
         "bottom-bar.manifest.json": {
           "pending": 0,
@@ -11,8 +11,8 @@
         },
         "component-text-zhcn.json": {
           "pending": 0,
-          "total": 1786,
-          "translated": 1786,
+          "total": 1790,
+          "translated": 1790,
           "untranslated": 0
         },
         "runtime-bi-zhcn.json": {
@@ -30,14 +30,14 @@
       "name": "APK 底栏与系统界面",
       "pending": 0,
       "progress_percent": 100.0,
-      "total": 2378,
+      "total": 2382,
       "unit": "条",
       "untranslated": 0
     }
   ],
   "domains": [
     {
-      "accepted": 2378,
+      "accepted": 2382,
       "categories": [
         "system_ui"
       ],
@@ -45,16 +45,16 @@
       "id": "system",
       "name": "系统界面",
       "progress_percent": 100.0,
-      "total": 2378
+      "total": 2382
     }
   ],
   "generated_at": "2026-10-13T00:00:00Z",
   "kind": "client",
   "release": {
     "abi": "arm64-v8a",
-    "client_resources_commit": "8e9b4e13471c2b0f3a0b218c2ffd149ff4675f37",
+    "client_resources_commit": "caf8e68007c95bc7f37f177e2425ce5ba5f8e67f",
     "client_version": "9.0.400",
-    "manifest_sha256": "37b67646a8eb348696f9a5395e4b05ae96a41a2a1f4c2db3d65727ec6f6e7b9b",
+    "manifest_sha256": "4d38167555f3adf20fa652dd4e163be7f96d340363d8c02b2e846509b225650f",
     "release_id": "client-9.0.400-arm64",
     "status": "published",
     "updated_at": "2026-10-13T00:00:00Z"
@@ -62,8 +62,8 @@
   "schema": "mltd.portal.resource-manifest/v1",
   "source": {
     "bottom_bar_manifest_sha256": "bbf33a45fd4daaf587af8369517fb1a801093d9f7d356ce67e06b4292c50a531",
-    "builtin_manifest_sha256": "37b67646a8eb348696f9a5395e4b05ae96a41a2a1f4c2db3d65727ec6f6e7b9b",
-    "commit": "8e9b4e13471c2b0f3a0b218c2ffd149ff4675f37",
+    "builtin_manifest_sha256": "4d38167555f3adf20fa652dd4e163be7f96d340363d8c02b2e846509b225650f",
+    "commit": "caf8e68007c95bc7f37f177e2425ce5ba5f8e67f",
     "repository": "kohakunamori/MLTDTranslationClient",
     "summary": "github-client-repository",
     "surface_count": 4
@@ -74,8 +74,8 @@
     "pending": 0,
     "reused": 0,
     "suggested": 0,
-    "total": 2378,
-    "translated": 2378,
+    "total": 2382,
+    "translated": 2382,
     "untranslated": 0
   }
 }
