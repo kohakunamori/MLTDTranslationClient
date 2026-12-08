@@ -1,30 +1,30 @@
 {
   "schema_version": 1,
   "kind": "mltd-apk-source-state",
-  "client_version": "9.0.400",
+  "client_version": "9.0.500",
   "provider": "hotplay",
   "latest_scope": "latest returned by Hotplay; not independently verified against Google Play",
-  "build_supported": true,
-  "build_target": "jp-9.0.400-arm64",
-  "source_apk_sha256": "cb3378802abe953337e08205bfa442d37aa69631742e8a3642b3553036efa249",
-  "source_entry_sha256": "fcc6ac5772f78902d4eac81fe445ffa4ab3cea686fd40ea78f8d4ecabe10903b",
-  "source_split_sha256": "949f56c450a4155eb5d194afbcec844ba5bda22eff0b6df13de802171d3e1230",
-  "catalogue": "localization/9.0.400/runtime-bi-zhcn.json",
+  "build_supported": false,
+  "build_target": null,
+  "source_apk_sha256": "a0b42677711ea36fcdcec5befb34462d3522822af606a4a853684a723c61393f",
+  "source_entry_sha256": "c2e4aee88c71495f97f9f74e620fbcb986154174cf13f7822a90e3f201803fcc",
+  "source_split_sha256": "ebf2fb7a06d6116d944d7ee59a95291a68d3b8400180c9f2a88f16305d0cc9cf",
+  "catalogue": "localization/9.0.500/runtime-bi-zhcn.json",
   "records": 632,
   "translatable_records": 585,
   "source_identity": {
     "provider": "hotplay",
-    "client_version": "9.0.400",
-    "version_code": 90400,
+    "client_version": "9.0.500",
+    "version_code": 90500,
     "abi": "arm64-v8a",
     "artifacts": {
       "base_apk": {
-        "provider_md5": "55bd248581155b483b3108bbc14eab17",
-        "bytes": 110468845
+        "provider_md5": "1a03b955e5f1462036b836929e0821a6",
+        "bytes": 110743277
       },
       "arm64_split": {
-        "provider_md5": "4c18f062f97779f812a81c8fedee4e7a",
-        "bytes": 65530067
+        "provider_md5": "b54b0999902ef8113fa278644bc71b78",
+        "bytes": 65730771
       }
     }
   },
