@@ -1,0 +1,10 @@
+{
+  "images_enabled": false,
+  "kind": "mltd-client-source-text",
+  "rows": [],
+  "schema_version": 1,
+  "source": {
+    "client_version": "9.0.550",
+    "source_apk_sha256": "e68d57c9b74a42656ab9ba79f530800eec3fc798c29b6e51c35c7f5aeeaa4eda"
+  }
+}
