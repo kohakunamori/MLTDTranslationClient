@@ -52,18 +52,18 @@
   "kind": "client",
   "release": {
     "abi": "arm64-v8a",
-    "client_resources_commit": "0a3aca7cdc12e55046c297b5e0baa22bfc08f478",
-    "client_version": "9.0.500",
-    "manifest_sha256": "b2fdceb2d7a02dde7502ba115038615be48cd730a39702002c8e5bb4299d4228",
-    "release_id": "client-9.0.500-arm64",
+    "client_resources_commit": "a9723ed2555474a7a1143d7eba291cc17ddc88b3",
+    "client_version": "9.0.550",
+    "manifest_sha256": "c11bedeb1035a6e83515ef9ebcec7817d8dde8cca0e071216140e7012fa23fe8",
+    "release_id": "client-9.0.550-arm64",
     "status": "published",
     "updated_at": "2026-10-13T00:00:00Z"
   },
   "schema": "mltd.portal.resource-manifest/v1",
   "source": {
-    "bottom_bar_manifest_sha256": "c81c3b0f21df4a97a26d029b7e9d5013432d56a89cf9c1ada475f6b3dd7d50d7",
-    "builtin_manifest_sha256": "b2fdceb2d7a02dde7502ba115038615be48cd730a39702002c8e5bb4299d4228",
-    "commit": "0a3aca7cdc12e55046c297b5e0baa22bfc08f478",
+    "bottom_bar_manifest_sha256": "e86d1029318175daaf17c40e412a4641df42e81ea12ebdde3778d0587cf197c4",
+    "builtin_manifest_sha256": "c11bedeb1035a6e83515ef9ebcec7817d8dde8cca0e071216140e7012fa23fe8",
+    "commit": "a9723ed2555474a7a1143d7eba291cc17ddc88b3",
     "repository": "kohakunamori/MLTDTranslationClient",
     "summary": "github-client-repository",
     "surface_count": 4

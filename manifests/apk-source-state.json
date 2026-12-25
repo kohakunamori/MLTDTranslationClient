@@ -4,8 +4,8 @@
   "client_version": "9.0.550",
   "provider": "hotplay",
   "latest_scope": "latest returned by Hotplay; not independently verified against Google Play",
-  "build_supported": false,
-  "build_target": null,
+  "build_supported": true,
+  "build_target": "jp-9.0.550-arm64",
   "source_apk_sha256": "e68d57c9b74a42656ab9ba79f530800eec3fc798c29b6e51c35c7f5aeeaa4eda",
   "source_entry_sha256": "46fca60ab37c848c876ecd158fca46d0248a8fb275153dffef5d62b77231bad1",
   "source_split_sha256": "f3c6dcda2ed136a1b87cf024a52c10064f18be4e2931f2abdfb0e8a0c2818b5e",
@@ -28,5 +28,5 @@
       }
     }
   },
-  "extractor_fingerprint": "ff68190ac6528a9558bff9f77bff1fbe8ebb695478783e86b8b9cdc014f3edbf"
+  "extractor_fingerprint": "0668f4d9d531aa0e1653daf442698add470537e96642049158010e8c595d1211"
 }
